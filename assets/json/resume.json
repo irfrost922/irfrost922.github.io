@@ -1,221 +1,292 @@
 {
   "basics": {
-    "name": "Albert Einstein",
-    "label": "Scientist",
-    "image": "",
-    "email": "einstein@example.com",
-    "phone": "(912) 123-4567",
-    "summary": "A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time",
+    "name": "Ian Frost",
+    "label": "Undergraduate Student",
+    "email": "Ianrfrost922@gmail.com",
+    "phone": "(510)-541-1546",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
+      "address": "831 Lincoln Ave",
+      "city": "Alameda",
+      "region": "CA"
     },
-    "profiles": []
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "ianrfrost",
+        "url": "https://linkedin.com/in/ianrfrost"
+      }
+    ]
   },
-  "work": [
-    {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Princeton University, NJ",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": ["Relativity", "Description 2."]
-    },
-    {
-      "name": "California Institute of Technology",
-      "position": "Visiting Professor",
-      "location": "Pasadena, California, US",
-      "startDate": "1933-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": ["Description 1.", "Description 2."]
-    },
-    {
-      "name": "Kaiser Wilhelm Institute for Physics",
-      "position": "Director",
-      "location": "Berlin, Germany",
-      "startDate": "1917-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": []
-    },
-    {
-      "name": "Karl-Ferdinand University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Prague, Czechoslovakia",
-      "startDate": "1911-01-01",
-      "endDate": "1917-01-01",
-      "summary": "",
-      "highlights": []
-    },
-    {
-      "name": "University of Zurich",
-      "position": "Associate Professor of Theoretical Physics",
-      "location": "Zurich, Switzerland",
-      "startDate": "1909-01-01",
-      "endDate": "1911-01-01",
-      "summary": "",
-      "highlights": []
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "People's Climate March",
-      "location": "Zurich, Switzerland",
-      "position": "Lead Organizer",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
-    }
-  ],
   "education": [
     {
-      "institution": "University of Zurich",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Physics",
-      "studyType": "PhD",
-      "startDate": "1900-01-01",
-      "endDate": "1905-01-01",
-      "score": "",
-      "courses": ["Theory of Relativity"],
-      "highlights": ["Description 1.", "Description 2."]
+      "studyType": "Bachelor of Science",
+      "area": "Physics and Mathematics",
+      "status": "In Progress",
+      "transferTerm": "Fall 2027"
     },
     {
-      "institution": "Eidgenössische Technische Hochschule",
-      "location": "Zurich, Switzerland",
-      "area": "Physics",
-      "studyType": "Federal teaching diploma",
-      "startDate": "1896-01-01",
-      "endDate": "1900-01-01",
-      "score": "",
-      "courses": [],
-      "highlights": ["Description 1.", "Description 2."]
-    }
-  ],
-  "awards": [
-    {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
+      "studyType": "Associate of Science",
+      "area": "Mathematics, Highest Honors",
+      "institution": "Laney College"
     },
     {
-      "title": "Max Planck Medal",
-      "date": "2029-01-01",
-      "awarder": "German Physical Society",
-      "summary": ""
-    }
-  ],
-  "certificates": [
-    {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-location-dot"
+      "studyType": "Associate of Science",
+      "area": "Physical and Natural Science, Highest Honors",
+      "institution": "Laney College"
     },
     {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-tag"
+      "studyType": "Certificate of Achievement",
+      "area": "Biomanufacturing",
+      "institution": "Laney College"
     },
     {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-envelope"
+      "studyType": "High School Diploma",
+      "institution": "Encinal High School",
+      "location": "Alameda CA"
     }
   ],
   "publications": [
     {
-      "name": "Zur Elektrodynamik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
+      "name": "Missing Transverse Energy",
+      "publisher": "ATLAS Open Data",
+      "releaseDate": "2026",
+      "authors": [
+        "Frost, I. R.",
+        "Marshall, Z.",
+        "Meloni, F."
+      ],
+      "type": "Jupyter Notebook",
+      "url": "https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata",
+      "status": "Submitted for publication"
     },
     {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
+      "name": "Kinematics",
+      "publisher": "ATLAS Open Data",
+      "releaseDate": "2026",
+      "authors": [
+        "Frost, I. R.",
+        "Marshall, Z.",
+        "Meloni, F."
+      ],
+      "type": "Jupyter Notebook",
+      "url": "https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/master/13-TeV-examples/uproot_python/kinematics.ipynb"
     },
     {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "name": "Fake Leptons",
+      "publisher": "ATLAS Open Data",
+      "releaseDate": "2026",
+      "authors": [
+        "Frost, I. R.",
+        "Marshall, Z.",
+        "Meloni, F."
+      ],
+      "type": "Jupyter Notebook",
+      "url": "https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/master/13-TeV-examples/uproot_python/fakeleptons.ipynb"
     }
   ],
+  "presentations": [
+    {
+      "title": "Effects of Penicillin-derived antibiotics on managing contamination in H. Erinaceus",
+      "event": "Bay Area Bioengineering Symposium",
+      "location": "Berkeley, CA",
+      "date": "2026-04",
+      "authors": [
+        "Frost, I",
+        "Wang, C",
+        "Fong, J"
+      ],
+      "type": "poster",
+      "summary": "Findings demonstrated complete suppression of bacterial growth with negligible morphological impact."
+    }
+  ],
+  "work": [
+    {
+      "name": "Lawrence Berkeley National Lab, CERN ATLAS Collaboration",
+      "position": "Affiliate Scientist",
+      "startDate": "2026-06",
+      "current": true,
+      "advisor": "Zachary Marshall",
+      "summary": "Full-time summer and part-time fall/spring role as an undergraduate physicist at the CERN ATLAS collaboration, hosted locally by the Lawrence Berkeley National Laboratory. Worked parallel in analysis and infrastructure, completing experimental analysis in high energy physics while maintaining systems for access and availability of open-source data. Authored three analysis papers including coded demonstrations and provided the largest metadata upgrade to the ATLAS Open Data database in its history. Currently developing analysis in high-energy jet physics to search for Dark Matter and Minimal Supersymmetric Standard Model (MSSM) signatures in experimental data."
+    },
+    {
+      "name": "Laney College, Microbiology, Fermentation, and Decomposition Lab",
+      "position": "Founder and Director",
+      "startDate": "2026-01",
+      "current": true,
+      "mentor": "Emily Quach (Self-Directed)",
+      "summary": "Built a laboratory from the ground up to study the behavior and biochemical processes in fungal species including Dikarya. Inaugural project centered around the behavior and morphology of H. erinaceus in synergy with Penicillin-derived antibiotics. Developed hypothesis-driven experimental procedures, safety procedures, SOP, quality control, and carried out data collection and analysis. Leading a group of 3 other undergraduate researchers, giving crucial research experience and lab skills to diverse, underserved community college students."
+    },
+    {
+      "name": "Laney College, Rocketry Team",
+      "position": "Chemistry Lead and Recovery Lead",
+      "startDate": "2025-10",
+      "current": true,
+      "advisor": "Mallory Barkdull",
+      "summary": "Lead of recovery design and chemistry in development and manufacturing of novel solid rocket designs. Key responsibilities include designing parachute deployment systems using chemical blasting primers, ensuring structural integrity and functional evacuation of recovery chambers. Designed and produced novel solid rocket propellants, utilizing Aluminum-assisted Ammonium Perchlorate HTPB compound fuel for use with M and N class rocketry motors, capable of reaching 10,000-20,000 Newton-Seconds of total impulse."
+    },
+    {
+      "name": "Laney College, Biomanufacturing Research Skills Program",
+      "position": "Program Student",
+      "startDate": "2023-08",
+      "endDate": "2025-06",
+      "advisor": "Emily Quach",
+      "summary": "Developed and documented processes to edit indicator proteins into E. coli bacterial genome utilizing CRISPR-Cas9, PCR, electrophoresis, chromatography, and protein purification. Performed quantitative and qualitative analysis assisted by bioinformatics to extract meaningful results and submitted an internal report on findings."
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Laney College Society of Biologists and Chemists",
+      "position": "Founder and President",
+      "startDate": "2026-01",
+      "endDate": "2026-09",
+      "summary": "Founder and president of the Society of Biologists and Chemists at Laney College. Manage the second-largest undergraduate student-led STEM organization at the Peralta Colleges, focused on research access, career development, and academic enrichment. Designed and presented technical seminars on research methodology and STEM career pathways to 20+ undergraduate students across the Peralta Colleges. Oversaw a full administrative team of undergraduate students, working hand in hand with college administrators and professionals to support student professional development. Spearheaded partnerships with industry and academic institutions, including UCSF Gladstone Institutes, Diversity by Doing, Genentech, and Emery Pharma to create internship and lab placement pipelines."
+    },
+    {
+      "organization": "Alameda Food Bank",
+      "position": "Volunteer Staff",
+      "startDate": "2024-06",
+      "current": true,
+      "summary": "Responsible for providing healthy, free nutrition for the unhoused and underserved population of Alameda."
+    }
+  ],
+  "awards": [
+    {
+      "title": "Undergraduate Laboratory Grant",
+      "awarder": "College of Alameda and MESA Foundation",
+      "date": "2026"
+    },
+    {
+      "title": "Associated Students Grant",
+      "awarder": "Laney College",
+      "date": "2026"
+    },
+    {
+      "title": "Academic Honor Student",
+      "awarder": "Laney College and College of Alameda",
+      "date": "2025"
+    },
+    {
+      "title": "Academic Honor Student",
+      "awarder": "Laney College and College of Alameda",
+      "date": "2026"
+    },
+    {
+      "title": "National Hispanic Recognition Award",
+      "awarder": "United States College Board",
+      "date": "2024"
+    }
+  ],
+  "memberships": [
+    {
+      "organization": "MESA Foundation",
+      "startDate": "2025",
+      "current": true,
+      "role": "Leadership Scholar"
+    },
+    {
+      "organization": "Phi Theta Kappa Honor Society",
+      "startDate": "2026",
+      "current": true
+    },
+    {
+      "organization": "Engineering Club",
+      "startDate": "2025",
+      "current": true,
+      "institution": "Laney College"
+    },
+    {
+      "organization": "American Chemical Society",
+      "startDate": "2026",
+      "current": true
+    }
+  ],
+  "coursework": {
+    "institution": "Peralta Colleges",
+    "overallGPA": 3.91,
+    "courses": [
+      {
+        "name": "Particle Physics: An Introduction",
+        "institution": "University of Geneva",
+        "years": "2026"
+      },
+      {
+        "name": "Physics with Calculus I-III: Classical Mechanics, Electricity and Magnetism, Optics/Modern Physics",
+        "institution": "Laney College",
+        "years": "2025-2026"
+      },
+      {
+        "name": "Calculus I, II, III, Linear Algebra & Differential Equations",
+        "institution": "College of Alameda",
+        "years": "2025-2026"
+      },
+      {
+        "name": "Coding in MATLAB, Structure of Computer Programs in Python, and C++",
+        "institution": "Laney College",
+        "years": "2025-2026"
+      }
+    ]
+  },
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
+      "name": "Computational",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "Quantitative Analysis",
+        "Monte Carlo Simulation",
+        "ATLAS ATHENA",
+        "MATLAB",
+        "Python",
+        "C++",
+        "SQL",
+        "AutoCAD",
+        "Fusion360",
+        "Unix/Linux CLI",
+        "Debian",
+        "Ubuntu",
+        "Raspbian/Raspberry PI",
+        "Cursor",
+        "Ollama",
+        "AI Model Training and Fine-Tuning",
+        "Microsoft Office",
+        "Google Workspace"
+      ]
+    },
+    {
+      "name": "Experimental",
+      "keywords": [
+        "Experiment Design",
+        "Data Acquisition",
+        "Liquid Column Chromatography",
+        "PCR",
+        "CRISPR-Cas9",
+        "Bacterial Transformation",
+        "Sterilization",
+        "Electrophoresis",
+        "Aseptic Technique",
+        "Media Prep",
+        "Titration",
+        "Distillation",
+        "Spectroscopic Characterization",
+        "GLP",
+        "cGMP",
+        "SOP",
+        "QA",
+        "Batch Record",
+        "CAPA"
       ]
     }
   ],
   "languages": [
     {
-      "language": "German",
-      "fluency": "Native speaker",
-      "icon": ""
+      "language": "Portuguese",
+      "fluency": "Fluent"
     },
     {
       "language": "English",
-      "fluency": "Fluent",
-      "icon": ""
-    }
-  ],
-  "interests": [
-    {
-      "name": "Physics",
-      "icon": "fa-solid fa-tag",
-      "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
-      ]
-    }
-  ],
-  "references": [
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
+      "fluency": "Fluent"
     },
     {
-      "name": "Professor Jane Smith",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
-    }
-  ],
-  "projects": [
-    {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01"
+      "language": "Spanish",
+      "fluency": "Intermediate"
     }
   ]
 }
