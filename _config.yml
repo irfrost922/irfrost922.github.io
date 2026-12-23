@@ -2,13 +2,15 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Research Portfolio # the website title (if blank, full name will be used instead)
+title: Ian Frost Research Portfolio # the website title (if blank, full name will be used instead)
 first_name: Ian
 middle_name: R.
 last_name: Frost
 contact_note: >
   ianrfrost922 [at] gmail.com
+  
   irfrost [at] lbl.gov
+  
   ian.rischard.frost [at] cern.ch
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
