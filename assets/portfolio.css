@@ -35,10 +35,30 @@ body .container {
   padding-inline: 0;
 }
 body #navbar {
+  opacity: 1;
   background: var(--paper);
   box-shadow: none;
   border-bottom: 1px solid var(--rule);
   padding: 14px 0;
+}
+#navbar #light-toggle i::before {
+  font: 21px/1 "Segoe UI Symbol", sans-serif;
+  color: var(--ink);
+}
+#navbar #light-toggle-system::before {
+  content: "◐";
+}
+#navbar #light-toggle-system::after {
+  content: none;
+}
+#navbar #light-toggle-light::before {
+  content: "☀";
+}
+#navbar #light-toggle-dark::before {
+  content: "☾";
+}
+[role="main"] a.primary span {
+  color: inherit;
 }
 #navbar .navbar-brand,
 #navbar .nav-link,
