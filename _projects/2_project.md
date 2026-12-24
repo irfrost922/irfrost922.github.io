@@ -4,12 +4,13 @@ title: Missing Transverse Energy
 permalink: /projects/2_project/
 description: Separating the momentum carried by neutrinos from the effects of detector resolution.
 area: ATLAS Open Data
+category: research
 importance: 2
 ---
 
 <link rel="stylesheet" href="/assets/portfolio.css" />
 
-<p class="eyebrow"><a href="/projects/">Research</a> &nbsp; / &nbsp; ATLAS Open Data</p>
+<p class="eyebrow"><a href="/projects/">Projects</a> &nbsp; / &nbsp; ATLAS Open Data</p>
 <h1>Missing Transverse Energy</h1>
 
 <div class="prose" markdown="1">
@@ -30,6 +31,6 @@ In simulation, I can compare the reconstructed momentum with the known momentum 
 
 Submitted to ATLAS Open Data with Zachary Marshall and Felix Meloni. [See the notebook list](/publications/).
 
-[← All research](/projects/)
+[← All projects](/projects/)
 
 </div>

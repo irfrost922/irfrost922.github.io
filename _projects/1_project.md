@@ -4,12 +4,13 @@ title: Monojet Dark Matter Search
 permalink: /projects/1_project/
 description: Measuring how efficiently ATLAS records collisions with a jet and missing momentum.
 area: ATLAS · Berkeley Lab
+category: research
 importance: 1
 ---
 
 <link rel="stylesheet" href="/assets/portfolio.css" />
 
-<p class="eyebrow"><a href="/projects/">Research</a> &nbsp; / &nbsp; ATLAS · Berkeley Lab</p>
+<p class="eyebrow"><a href="/projects/">Projects</a> &nbsp; / &nbsp; ATLAS · Berkeley Lab</p>
 <h1>Monojet Dark Matter Search</h1>
 
 <div class="prose" markdown="1">
@@ -28,6 +29,6 @@ I group those events by missing transverse energy and measure the fraction in ea
 
 The search is blinded. I’m sharing my [event selection, cutflow and plotting scripts](/repositories/) without internal data or search results.
 
-[← All research](/projects/)
+[← All projects](/projects/)
 
 </div>

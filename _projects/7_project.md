@@ -4,12 +4,13 @@ title: Kinematics
 permalink: /projects/7_project/
 description: Reconstructing a Z boson from two muons and comparing collision data with simulation.
 area: ATLAS Open Data
+category: research
 importance: 3
 ---
 
 <link rel="stylesheet" href="/assets/portfolio.css" />
 
-<p class="eyebrow"><a href="/projects/">Research</a> &nbsp; / &nbsp; ATLAS Open Data</p>
+<p class="eyebrow"><a href="/projects/">Projects</a> &nbsp; / &nbsp; ATLAS Open Data</p>
 <h1>Kinematics</h1>
 
 <div class="prose" markdown="1">
@@ -28,6 +29,6 @@ The second part of the notebook applies a Lorentz boost to the muons. You can co
 
 [Open the Kinematics notebook on GitHub ↗](https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/main/13-TeV-examples/uproot_python/kinematics.ipynb)
 
-[← All research](/projects/)
+[← All projects](/projects/)
 
 </div>

@@ -270,8 +270,8 @@ footer a {
 }
 .study:hover h3,
 .study:hover .arrow,
-.entry:hover h2,
-.entry h2 span {
+.entry:hover h3,
+.entry h3 span {
   color: var(--blue);
 }
 .note {
@@ -281,22 +281,26 @@ footer a {
   border-top: 1px solid var(--rule);
   margin-top: 36px;
 }
+.project-group {
+  scroll-margin-top: 100px;
+  margin-top: 44px;
+}
 .catalog {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 0 6%;
-  margin-top: 48px;
+  margin-top: 20px;
 }
 .catalog .entry {
   padding: 30px 0;
   border-top: 1px solid var(--rule);
   text-decoration: none;
 }
-.entry h2 {
+.entry h3 {
   font-size: 32px;
   margin: 14px 0;
 }
-.entry h2 span {
+.entry h3 span {
   font:
     22px Arial,
     sans-serif;

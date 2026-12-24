@@ -4,12 +4,13 @@ title: Student Research Lab
 permalink: /projects/student-lab/
 description: Building a student-led microbiology lab and presenting our first study at the Bay Area Bioengineering Symposium.
 area: Laney College
+category: research
 importance: 6
 ---
 
 <link rel="stylesheet" href="/assets/portfolio.css" />
 
-<p class="eyebrow"><a href="/projects/">Research</a> &nbsp; / &nbsp; Laney College</p>
+<p class="eyebrow"><a href="/projects/">Projects</a> &nbsp; / &nbsp; Laney College</p>
 <h1>Student Research Lab</h1>
 
 <div class="prose" markdown="1">
@@ -26,6 +27,6 @@ We studied contamination in lion’s mane fungus (_Hericium erinaceus_) and cons
 
 I also founded the Laney College Society of Biologists and Chemists. I led seminars on research methods and STEM careers for students across the Peralta Colleges and worked with local organizations to connect students with lab experience.
 
-[← All research](/projects/)
+[← All projects](/projects/)
 
 </div>

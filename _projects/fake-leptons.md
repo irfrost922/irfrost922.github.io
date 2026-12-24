@@ -4,12 +4,13 @@ title: Fake Leptons
 permalink: /projects/fake-leptons/
 description: Investigating why a detector can reconstruct a different number of leptons than a decay produces.
 area: ATLAS Open Data
+category: research
 importance: 4
 ---
 
 <link rel="stylesheet" href="/assets/portfolio.css" />
 
-<p class="eyebrow"><a href="/projects/">Research</a> &nbsp; / &nbsp; ATLAS Open Data</p>
+<p class="eyebrow"><a href="/projects/">Projects</a> &nbsp; / &nbsp; ATLAS Open Data</p>
 <h1>Fake Leptons</h1>
 
 <div class="prose" markdown="1">
@@ -28,6 +29,6 @@ A photon can interact with detector material and produce an electron–positron 
 
 [Open the Fake Leptons notebook on GitHub ↗](https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/main/13-TeV-examples/uproot_python/fakeleptons.ipynb)
 
-[← All research](/projects/)
+[← All projects](/projects/)
 
 </div>

@@ -10,9 +10,9 @@ permalink: /
   <div>
     <p class="eyebrow">Experimental particle physics</p>
     <h1>Ian R. Frost</h1>
-    <p class="lede">I study what goes missing in proton collisions.</p>
-    <p>I’m an undergraduate studying physics and mathematics at the College of Alameda and an affiliate scientist at Lawrence Berkeley National Laboratory. With the ATLAS Collaboration at CERN, I look for signs of dark matter in collisions that produce a high-energy jet.</p>
-    <div class="actions"><a class="primary" href="/projects/">Explore research <span aria-hidden="true">→</span></a><a href="/cv/">View CV</a></div>
+    <p class="lede">Lawrence Berkeley National Laboratory · ATLAS Collaboration · College of Alameda</p>
+    <p>I study physics and mathematics at the College of Alameda and work as an affiliate scientist at Berkeley Lab. I search for signs of dark matter in ATLAS collisions by studying events with a high-energy jet and an imbalance in transverse momentum.</p>
+    <div class="actions"><a class="primary" href="/projects/">Explore projects <span aria-hidden="true">→</span></a><a href="/cv/">View CV</a></div>
   </div>
   <figure class="display">
     <a id="figure-link" href="/assets/img/boom.png"><img id="figure-img" src="/assets/img/boom.png" alt="Particle tracks radiating from a collision inside the ATLAS detector" width="1414" height="695" fetchpriority="high" /></a>
@@ -34,7 +34,8 @@ permalink: /
 
 <section class="note">
   <h2>Working in the open</h2>
-  <div><p>I write Python notebooks for <a href="https://opendata.atlas.cern/">ATLAS Open Data</a>. You can start with a pair of muons, reconstruct the mass of the particle they came from, and compare your result with simulation.</p>
-  <p>At Laney College, I founded a student research lab and the Society of Biologists and Chemists to help other community college students get hands-on research experience.</p>
-  <p>For questions about my work, email <a href="mailto:irfrost@lbl.gov">irfrost@lbl.gov</a>.</p></div>
+  <div>
+    <p>Through <a href="https://opendata.atlas.cern/">ATLAS Open Data</a>, we make collision data public and open-source the code we use to analyze it. Students can work with real measurements from the Large Hadron Collider without having to join a research group first.</p>
+    <p>To make advanced high-energy physics easier to learn, we pair each step in our <a href="/publications/">Python notebooks</a> with the reasoning behind it. Students can reproduce a result, change which events they select, and see how that choice affects the comparison between data and simulation.</p>
+  </div>
 </section>
