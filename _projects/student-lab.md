@@ -25,7 +25,7 @@ We studied contamination in lion’s mane fungus (_Hericium erinaceus_) and cons
 
 ## Research access
 
-I also founded the Laney College Society of Biologists and Chemists. I led seminars on research methods and STEM careers for students across the Peralta Colleges and worked with local organizations to connect students with lab experience.
+Our work was conducted through the Laney College Society of Biologists and Chemists. I led seminars on research methods and STEM careers for students across the Peralta Colleges and worked with local organizations to connect students with lab experience. Members from the club were give the opportunity to apply to the lab, propose their own research, and ultimately presented our work alongside lab members.
 
 [← All projects](/projects/)
 
