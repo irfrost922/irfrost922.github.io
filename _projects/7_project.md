@@ -2,7 +2,7 @@
 layout: default
 title: Kinematics
 permalink: /projects/7_project/
-description: Reconstructing a Z boson from two muons and comparing collision data with simulation.
+description: An introduction to particle kinematics in high-energy physics through worked examples with ATLAS Open Data.
 area: ATLAS Open Data
 category: research
 importance: 3
@@ -15,11 +15,11 @@ importance: 3
 
 <div class="prose" markdown="1">
 
-A Z boson decays before it reaches the detector. Its decay products still carry enough information to estimate its mass. In this notebook, I use a pair of muons to show how that reconstruction works.
+This notebook teaches the fundamentals of particle kinematics and how to apply them in high-energy physics analyses. Students use ATLAS Open Data to work with four-vectors, calculate invariant masses and explore how particle motion looks in different reference frames.
 
 ## Finding the peak
 
-Each muon has a measured energy and three momentum components. Adding the two four-vectors gives the candidate’s total energy and momentum. Its invariant mass stays the same even when we switch reference frames.
+For example, a Z boson decays before it reaches the detector, but we can estimate its mass from the two muons it leaves behind. Each muon has a measured energy and three momentum components. Adding the two four-vectors gives the candidate’s total energy and momentum. Its invariant mass stays the same even when we switch reference frames.
 
 <figure><img src="/assets/img/kinematics/invmass.png" alt="Normalized dimuon mass distribution with a peak near 91 GeV" /><figcaption>The blue outline shows ATLAS collision data, and the shaded distribution shows simulation. Both peak near the Z boson mass, marked in red.</figcaption></figure>
 

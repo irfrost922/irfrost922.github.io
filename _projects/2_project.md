@@ -2,7 +2,7 @@
 layout: default
 title: Missing Transverse Energy
 permalink: /projects/2_project/
-description: Separating the momentum carried by neutrinos from the effects of detector resolution.
+description: A hands-on guide to measuring, characterizing and using missing transverse energy in high-energy physics analyses.
 area: ATLAS Open Data
 category: research
 importance: 2
@@ -15,7 +15,7 @@ importance: 2
 
 <div class="prose" markdown="1">
 
-Even a collision with no invisible particles can appear to have missing momentum. In this notebook I use simulated ATLAS Open Data samples to ask how much of the imbalance comes from measurement.
+This instructional notebook introduces missing transverse energy (MET) and shows how physicists use it to study collisions. Using ATLAS Open Data, students learn to read MET distributions, evaluate the measurement scale and resolution, and interpret an imbalance in different decay channels.
 
 ## Two ways to get an imbalance
 

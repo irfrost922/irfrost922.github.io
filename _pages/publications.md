@@ -20,7 +20,7 @@ I developed these Jupyter notebooks with Zachary Marshall and Felix Meloni. Each
 
 ### Kinematics
 
-I. R. Frost, Z. Marshall and F. Meloni (2026). Reconstruct a Z boson from two muons and explore how a change of reference frame affects what you measure.
+I. R. Frost, Z. Marshall and F. Meloni (2026). An introductory notebook on particle kinematics. Students learn to use four-vectors, invariant mass and Lorentz boosts to analyze collision data.
 
 [Open notebook ↗](https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/main/13-TeV-examples/uproot_python/kinematics.ipynb) · [View figures](/projects/7_project/)
 
@@ -32,7 +32,7 @@ I. R. Frost, Z. Marshall and F. Meloni (2026). Investigate differences between t
 
 ### Missing Transverse Energy
 
-I. R. Frost, Z. Marshall and F. Meloni (2026). **Submitted for publication.** Compare missing momentum across decay channels and measure the effects of detector resolution.
+I. R. Frost, Z. Marshall and F. Meloni (2026). **Submitted for publication.** A practical introduction to missing transverse energy. Students learn how to characterize it and interpret it in high-energy physics analyses.
 
 [Read the analysis](/projects/2_project/)
 

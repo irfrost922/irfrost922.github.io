@@ -9,7 +9,7 @@ description: Education, research experience, leadership and honors of Ian R. Fro
 
 <link rel="stylesheet" href="/assets/portfolio.css" />
 
-<div class="sectionhead cvhead"><h1>Ian R. Frost</h1><a class="primary" href="/assets/pdf/ian-frost-cv.pdf" download>Download CV ↓</a></div>
+<div class="sectionhead cvhead"><h1>Ian R. Frost</h1><a class="primary" href="/assets/pdf/ian-frost-cv.pdf?v=c7431c3" download>Download CV ↓</a></div>
 
 <div class="prose vitae" markdown="1">
 
@@ -27,7 +27,7 @@ description: Education, research experience, leadership and honors of Ian R. Fro
 
 **ATLAS Collaboration, CERN** · June 2026 – present · Advisor Zachary Marshall
 
-- Study monojet events in ATLAS Run 2 and Run 3 data, with a focus on missing transverse energy trigger efficiency.
+- Search for signatures of dark matter and supersymmetry in ATLAS Run 2 and Run 3 events with recoiling jets.
 - Wrote three instructional notebooks and developed tools to audit and correct metadata for ATLAS Open Data.
 
 ### Founder and Director · Laney College

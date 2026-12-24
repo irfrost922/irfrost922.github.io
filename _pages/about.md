@@ -11,7 +11,7 @@ permalink: /
     <p class="eyebrow">Experimental particle physics</p>
     <h1>Ian R. Frost</h1>
     <p class="lede">Lawrence Berkeley National Laboratory · ATLAS Collaboration · College of Alameda</p>
-    <p>I study physics and mathematics at the College of Alameda and work as an affiliate scientist at Berkeley Lab. I search for signs of dark matter in ATLAS collisions by studying events with a high-energy jet and an imbalance in transverse momentum.</p>
+    <p>I study physics and mathematics at the College of Alameda and work as an affiliate scientist at Berkeley Lab. I study ATLAS collisions with recoiling jets to search for signatures of dark matter and supersymmetry.</p>
     <div class="actions"><a class="primary" href="/projects/">Explore projects <span aria-hidden="true">→</span></a><a href="/cv/">View CV</a></div>
   </div>
   <figure class="display">

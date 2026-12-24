@@ -2,7 +2,7 @@
 layout: default
 title: Monojet Dark Matter Search
 permalink: /projects/1_project/
-description: Measuring how efficiently ATLAS records collisions with a jet and missing momentum.
+description: Searching ATLAS events with recoiling jets for signatures of dark matter and supersymmetry (SUSY).
 area: ATLAS · Berkeley Lab
 category: research
 importance: 1
@@ -15,11 +15,11 @@ importance: 1
 
 <div class="prose" markdown="1">
 
-If a pair of invisible particles leaves the detector, what could we see? A jet of particles recoiling against the pair could give us a clue. In this search, I work with ATLAS Run 2 and Run 3 data at Lawrence Berkeley National Laboratory.
+I search ATLAS Run 2 and Run 3 data for signatures of dark matter and supersymmetry (SUSY). I study collisions in which a high-energy jet recoils against particles that may escape the detector, leaving an imbalance in transverse momentum.
 
 <figure><img src="/assets/img/zprime.png" alt="Quarks producing a mediator that decays into two invisible particles, with a gluon radiated from an incoming quark" width="675" height="382" /><figcaption>One possible monojet process. The radiated gluon produces a jet, while the two χ particles escape detection. This diagram illustrates the hypothesis.</figcaption></figure>
 
-## Which events make it into the sample?
+## Measuring trigger efficiency for the search
 
 The trigger decides which collisions the experiment records. If we use the missing transverse energy trigger to select our sample, we can’t see the events it missed. To measure its efficiency, I start with events selected by a separate electron trigger.
 
