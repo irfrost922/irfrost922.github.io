@@ -1,0 +1,463 @@
+:root {
+  --paper: #f9f9f6;
+  --ink: #142238;
+  --muted: #455369;
+  --rule: #ccd2da;
+  --blue: #1649c5;
+  --global-bg-color: var(--paper);
+  --global-text-color: var(--ink);
+  --global-theme-color: var(--blue);
+  --serif: Georgia, "Times New Roman", serif;
+}
+html[data-theme="dark"] {
+  --paper: #101824;
+  --ink: #f2f4fa;
+  --muted: #c1cad8;
+  --rule: #37455a;
+  --blue: #92b6ff;
+  --global-bg-color: var(--paper);
+  --global-text-color: var(--ink);
+  --global-theme-color: var(--blue);
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    400 17px/1.65 "Segoe UI",
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+body .container {
+  width: min(90%, 1130px);
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+body #navbar {
+  background: var(--paper);
+  box-shadow: none;
+  border-bottom: 1px solid var(--rule);
+  padding: 14px 0;
+}
+#navbar .navbar-brand,
+#navbar .nav-link,
+#navbar button {
+  color: var(--ink);
+}
+#navbar .navbar-brand,
+#navbar .container:not(:has(.navbar-brand))::before {
+  font: 600 22px/1.4 var(--serif) !important;
+  letter-spacing: -0.04em;
+}
+#navbar .container:not(:has(.navbar-brand))::before {
+  content: "Ian R. Frost";
+}
+#navbar .navbar-menu-list {
+  gap: 15px;
+}
+#navbar .nav-link {
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+#navbar .active .nav-link,
+#navbar .nav-link:hover {
+  color: var(--blue);
+}
+#navbar .active .nav-link {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+#navbar .navbar-toggler {
+  margin-left: auto;
+}
+[role="main"] {
+  padding-top: 40px;
+  padding-bottom: 80px;
+  min-height: 75vh;
+  overflow-wrap: anywhere;
+}
+[role="main"] :is(h1, h2, h3) {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+[role="main"] h1 {
+  font-size: clamp(46px, 6vw, 82px);
+  letter-spacing: -0.052em;
+  margin: 0 0 28px;
+}
+[role="main"] h2 {
+  font-size: clamp(29px, 3vw, 41px);
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+[role="main"] h3 {
+  font-size: 26px;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+[role="main"] p,
+[role="main"] li {
+  color: var(--muted);
+}
+[role="main"] a,
+footer a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+[role="main"] a:hover {
+  text-decoration-thickness: 2px;
+}
+[role="main"] :focus-visible,
+#navbar :focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+[role="main"] .eyebrow,
+.number,
+.display figcaption {
+  font:
+    600 12px/1.5 Consolas,
+    "Courier New",
+    monospace;
+  letter-spacing: 0.095em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+[role="main"] .intro {
+  display: grid;
+  grid-template-columns: 0.91fr 1.09fr;
+  align-items: center;
+  gap: 6%;
+  margin: 0 0 72px;
+}
+.intro h1 {
+  font-size: clamp(60px, 7.65vw, 103px);
+  margin: 16px 0 20px;
+}
+.intro .lede {
+  font: italic 26px/1.27 var(--serif);
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+.actions,
+.sectionhead,
+.display figcaption {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+}
+.actions {
+  margin-top: 30px;
+  justify-content: flex-start;
+  gap: 26px;
+}
+.actions a,
+.sectionhead a {
+  font-size: 15px;
+  font-weight: 600;
+}
+[role="main"] a.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  background: var(--blue);
+  color: var(--paper);
+  padding: 12px 21px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+[role="main"] a.primary:hover {
+  background: var(--ink);
+}
+.display {
+  margin: 0;
+  min-width: 0;
+}
+#figure-link {
+  display: block;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+#figure-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.42;
+  object-fit: cover;
+}
+#figure-img.chart {
+  object-fit: contain;
+}
+.display figcaption {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  margin-top: 12px;
+  white-space: pre-wrap;
+}
+.controls:not([hidden]) {
+  display: flex;
+  gap: 8px;
+}
+.controls button {
+  cursor: pointer;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  width: 38px;
+  height: 38px;
+  font:
+    20px/1 Arial,
+    sans-serif;
+}
+.controls button:hover {
+  color: var(--paper);
+  background: var(--blue);
+}
+.sectionhead {
+  margin-bottom: 26px;
+  flex-wrap: wrap;
+}
+[role="main"] .study {
+  display: grid;
+  grid-template-columns: 5% 37% 1fr 5%;
+  align-items: center;
+  border-top: 1px solid var(--rule);
+  padding: 24px 0;
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 16px;
+}
+.study h3 {
+  padding-right: 20px;
+}
+.arrow {
+  justify-self: end;
+  font-size: 23px;
+}
+.study:hover h3,
+.study:hover .arrow,
+.entry:hover h2,
+.entry h2 span {
+  color: var(--blue);
+}
+.note {
+  display: grid;
+  grid-template-columns: 42% 1fr;
+  padding-top: 52px;
+  border-top: 1px solid var(--rule);
+  margin-top: 36px;
+}
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 6%;
+  margin-top: 48px;
+}
+.catalog .entry {
+  padding: 30px 0;
+  border-top: 1px solid var(--rule);
+  text-decoration: none;
+}
+.entry h2 {
+  font-size: 32px;
+  margin: 14px 0;
+}
+.entry h2 span {
+  font:
+    22px Arial,
+    sans-serif;
+}
+.prose {
+  max-width: 780px;
+  font-size: 18px;
+}
+.prose h2 {
+  margin: 46px 0 18px;
+  border-top: 1px solid var(--rule);
+  padding-top: 24px;
+}
+.prose h3 {
+  margin: 30px 0 12px;
+  scroll-margin-top: 110px;
+}
+.prose h2 {
+  scroll-margin-top: 110px;
+}
+.prose strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.prose li {
+  margin: 8px 0;
+}
+.prose figure {
+  margin: 32px 0;
+}
+.prose figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: auto;
+  background: white;
+  border-radius: 6px;
+}
+.prose figcaption {
+  color: var(--muted);
+  font:
+    15px/1.5 "Segoe UI",
+    Arial,
+    sans-serif;
+  margin-top: 12px;
+}
+.cvhead h1 {
+  margin: 0;
+}
+body footer {
+  color: var(--muted);
+  background: var(--paper);
+  border-top: 1px solid var(--rule);
+  padding: 28px 0;
+  font-size: 14px;
+}
+body footer a {
+  color: var(--blue);
+}
+@media (max-width: 950px) {
+  #navbar .navbar-menu-list {
+    gap: 1px;
+  }
+  .intro .lede {
+    font-size: 23px;
+  }
+  #figure-img {
+    aspect-ratio: 1.1;
+  }
+  .study h3 {
+    font-size: 22px;
+  }
+}
+@media (max-width: 800px) {
+  [role="main"] {
+    padding-top: 12px;
+    padding-bottom: 44px;
+  }
+  [role="main"] .intro,
+  .note,
+  .catalog {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .intro h1 {
+    font-size: clamp(56px, 12vw, 80px);
+  }
+  .display {
+    margin-top: 34px;
+  }
+  #figure-img {
+    aspect-ratio: 1.6;
+  }
+  [role="main"] .intro {
+    margin-bottom: 40px;
+  }
+  [role="main"] .study {
+    grid-template-columns: 34px 1fr 26px;
+    gap: 8px 0;
+  }
+  .study span:nth-child(3) {
+    grid-column: 2/3;
+  }
+  .study .arrow {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .note h2 {
+    margin-bottom: 22px;
+  }
+  .prose {
+    font-size: 17px;
+  }
+  .catalog {
+    margin-top: 28px;
+  }
+}
+@media (min-width: 576px) and (max-width: 720px) {
+  #navbar .container {
+    width: 97%;
+  }
+  #navbar .nav-link {
+    font-size: 13px;
+    padding-inline: 5px;
+  }
+  #navbar .navbar-brand {
+    margin-right: 0;
+  }
+}
+@media print {
+  @page {
+    size: letter;
+    margin: 0.58in 0.7in;
+  }
+  body,
+  html {
+    background: white !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body > header,
+  body > footer,
+  .cvhead a,
+  #back-to-top,
+  ninja-keys {
+    display: none !important;
+  }
+  body [role="main"].container {
+    width: 100%;
+    margin: 0 !important;
+    padding: 0;
+  }
+  .cvhead {
+    margin-bottom: 5pt;
+  }
+  .cvhead h1 {
+    font-size: 31pt;
+  }
+  .vitae {
+    font:
+      10.5pt/1.4 Arial,
+      sans-serif;
+  }
+  .vitae p,
+  .vitae ul {
+    margin: 4pt 0 7pt;
+  }
+  .vitae li {
+    margin: 2pt 0;
+  }
+  .vitae h2 {
+    font-size: 17pt;
+    margin: 13pt 0 7pt;
+    padding-top: 7pt;
+  }
+  .vitae h3 {
+    font-size: 13pt;
+    margin: 10pt 0 4pt;
+  }
+  .cvbreak {
+    break-before: page;
+  }
+  [role="main"] a {
+    text-decoration: none;
+  }
+}
