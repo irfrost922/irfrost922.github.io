@@ -220,6 +220,12 @@ exclude:
   - _books/
   - _teachings/
   - assets/rendercv/
+  - assets/html/
+  - assets/jupyter/
+  - assets/plotly/
+  - assets/bibliography/
+  - assets/audio/
+  - assets/video/
   - assets/pdf/example_pdf.pdf
   - assets/img/prof_pic.jpg
   - assets/img/prof_pic_color.png

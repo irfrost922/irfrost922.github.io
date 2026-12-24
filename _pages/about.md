@@ -2,8 +2,6 @@
 layout: default
 title: about
 permalink: /
-nav: true
-nav_order: 1
 ---
 
 <link rel="stylesheet" href="/assets/portfolio.css" />
