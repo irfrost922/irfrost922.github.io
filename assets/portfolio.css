@@ -42,7 +42,9 @@ body #navbar {
   padding: 14px 0;
 }
 #navbar #light-toggle i::before {
-  font: 21px/1 "Segoe UI Symbol", sans-serif;
+  font:
+    21px/1 "Segoe UI Symbol",
+    sans-serif;
   color: var(--ink);
 }
 #navbar #light-toggle-system::before {
