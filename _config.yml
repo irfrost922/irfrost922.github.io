@@ -2,21 +2,14 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Ian Frost Research Portfolio # the website title (if blank, full name will be used instead)
+title: Ian R. Frost
 first_name: Ian
 middle_name: R.
 last_name: Frost
-contact_note: >
-  ianrfrost922 [at] gmail.com
-  
-  irfrost [at] lbl.gov
-  
-  ian.rischard.frost [at] cern.ch
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
-footer_text: >
-
-keywords: academic-website, portfolio-website # add your own keywords or leave empty
+contact_note: ""
+description: Ian R. Frost studies particle physics with the ATLAS Collaboration at Lawrence Berkeley National Laboratory and develops teaching materials for ATLAS Open Data.
+footer_text: '<a href="mailto:irfrost@lbl.gov">irfrost@lbl.gov</a> &nbsp; · &nbsp; <a href="https://github.com/irfrost922">GitHub</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/ianrfrost/">LinkedIn</a>'
+keywords: Ian Frost, ATLAS Open Data, particle physics, Berkeley Lab, missing transverse momentum
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -25,7 +18,7 @@ url: https://research.sickofmeaning.com # the base hostname & protocol for your 
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
-back_to_top: true # set to false to disable the back to top button
+back_to_top: false # set to false to disable the back to top button
 
 # -----------------------------------------------------------------------------
 # Theme
@@ -98,14 +91,14 @@ al_folio:
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
-search_enabled: true
+footer_fixed: false
+search_enabled: false
 socials_in_search: true
 posts_in_search: false
 bib_search: true
 
 # Dimensions
-max_width: 930px
+max_width: 1130px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
@@ -223,6 +216,15 @@ kramdown:
 include: ["_pages"]
 exclude:
   - _posts/
+  - _news/
+  - _books/
+  - _teachings/
+  - assets/rendercv/
+  - assets/pdf/example_pdf.pdf
+  - assets/img/prof_pic.jpg
+  - assets/img/prof_pic_color.png
+  - test/
+  - requirements.txt
   - AGENTS.md
   - al-folio-upgrade-report.md
   - bin/
@@ -339,7 +341,7 @@ jekyll-archives:
       tags: "/blog/:type/:name/"
       categories: "/blog/:type/:name/"
   books:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
+    enabled: [] # enables year, tag and category archives (remove if you need to disable one of them).
 
 display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
 display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
@@ -349,8 +351,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Frost]
+  first_name: [Ian, I.]
 
   style: apa
   locale: en
@@ -468,14 +470,14 @@ lazy_loading_images: true # enables lazy loading of images (recommended)
 enable_google_verification: false # enables google site verification
 enable_bing_verification: false # enables bing site verification
 enable_cookie_consent: false # enables GDPR-compliant cookie consent dialog (https://github.com/orestbida/cookieconsent)
-enable_masonry: true # enables automatic project cards arrangement
-enable_math: true # enables math typesetting (uses MathJax)
+enable_masonry: false # enables automatic project cards arrangement
+enable_math: false # enables math typesetting (uses MathJax)
 enable_tooltips: false # enables automatic tooltip links generated for each section titles on pages and posts
 enable_darkmode: true # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
 enable_project_categories: true # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
-enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position
+enable_progressbar: false # enables a horizontal progress bar linked to the vertical scroll position
 enable_video_embedding: false # enables video embedding for bibtex entries. If false, the button opens the video link in a new window.
 
 # -----------------------------------------------------------------------------

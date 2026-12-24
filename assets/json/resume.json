@@ -2,10 +2,8 @@
   "basics": {
     "name": "Ian Frost",
     "label": "Undergraduate Student",
-    "email": "Ianrfrost922@gmail.com",
-    "phone": "(510)-541-1546",
+    "email": "irfrost@lbl.gov",
     "location": {
-      "address": "831 Lincoln Ave",
       "city": "Alameda",
       "region": "CA"
     },
@@ -50,11 +48,7 @@
       "name": "Missing Transverse Energy",
       "publisher": "ATLAS Open Data",
       "releaseDate": "2026",
-      "authors": [
-        "Frost, I. R.",
-        "Marshall, Z.",
-        "Meloni, F."
-      ],
+      "authors": ["Frost, I. R.", "Marshall, Z.", "Meloni, F."],
       "type": "Jupyter Notebook",
       "url": "https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata",
       "status": "Submitted for publication"
@@ -63,25 +57,17 @@
       "name": "Kinematics",
       "publisher": "ATLAS Open Data",
       "releaseDate": "2026",
-      "authors": [
-        "Frost, I. R.",
-        "Marshall, Z.",
-        "Meloni, F."
-      ],
+      "authors": ["Frost, I. R.", "Marshall, Z.", "Meloni, F."],
       "type": "Jupyter Notebook",
-      "url": "https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/master/13-TeV-examples/uproot_python/kinematics.ipynb"
+      "url": "https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/main/13-TeV-examples/uproot_python/kinematics.ipynb"
     },
     {
       "name": "Fake Leptons",
       "publisher": "ATLAS Open Data",
       "releaseDate": "2026",
-      "authors": [
-        "Frost, I. R.",
-        "Marshall, Z.",
-        "Meloni, F."
-      ],
+      "authors": ["Frost, I. R.", "Marshall, Z.", "Meloni, F."],
       "type": "Jupyter Notebook",
-      "url": "https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/master/13-TeV-examples/uproot_python/fakeleptons.ipynb"
+      "url": "https://github.com/atlas-outreach-data-tools/notebooks-collection-opendata/blob/main/13-TeV-examples/uproot_python/fakeleptons.ipynb"
     }
   ],
   "presentations": [
@@ -90,11 +76,7 @@
       "event": "Bay Area Bioengineering Symposium",
       "location": "Berkeley, CA",
       "date": "2026-04",
-      "authors": [
-        "Frost, I",
-        "Wang, C",
-        "Fong, J"
-      ],
+      "authors": ["Frost, I", "Wang, C", "Fong, J"],
       "type": "poster",
       "summary": "Findings demonstrated complete suppression of bacterial growth with negligible morphological impact."
     }

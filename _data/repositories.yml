@@ -1,8 +1,5 @@
 github_users:
   - irfrost922
-
-repo_description_lines_max: 2
-
 github_repos:
   - atlas-outreach-data-tools/notebooks-collection-opendata
-  - irfrost922/github-bound
+  - irfrost922/irfrost922.github.io

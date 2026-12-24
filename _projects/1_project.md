@@ -1,18 +1,33 @@
 ---
-layout: page
+layout: default
 title: Monojet Dark Matter Search
-description: Internal data search using ATLAS data from runs 2 and 3
-img: assets/img/zprime.png
+permalink: /projects/1_project/
+description: Measuring how efficiently ATLAS records collisions with a jet and missing momentum.
+area: ATLAS · Berkeley Lab
 importance: 1
-category: work
-related_publications: false
 ---
 
-Currently, the data involved in this project has not been unblinded, and I cannot share any of its plots. However, the scripts I have written to process the data are available below for viewing, and can be configured and tested if desired. 
+<link rel="stylesheet" href="/assets/portfolio.css" />
 
-## MET Trigger Scaling
+<p class="eyebrow"><a href="/projects/">Research</a> &nbsp; / &nbsp; ATLAS · Berkeley Lab</p>
+<h1>Monojet Dark Matter Search</h1>
 
-- [Pilot run for Monte Carlo models](https://github.com/irfrost922/irfrost922.github.io/blob/main/assets/scripts/scan_met_trigger_mc_pilot.py)
-- [Full-scale data taking/cutflow run for collision data](https://github.com/irfrost922/irfrost922.github.io/blob/main/assets/scripts/run_met_trigger_period.py)
-- [Full-scale data taking/cutflow run for Monte Carlo data](https://github.com/irfrost922/irfrost922.github.io/blob/main/assets/scripts/run_met_trigger_mc_period.py)
-- [Merge/histogram run for data and Monte Carlo](https://github.com/irfrost922/irfrost922.github.io/blob/main/assets/scripts/plot_met_trigger_efficiency.py)
+<div class="prose" markdown="1">
+
+If a pair of invisible particles leaves the detector, what could we see? A jet of particles recoiling against the pair could give us a clue. In this search, I work with ATLAS Run 2 and Run 3 data at Lawrence Berkeley National Laboratory.
+
+<figure><img src="/assets/img/zprime.png" alt="Quarks producing a mediator that decays into two invisible particles, with a gluon radiated from an incoming quark" width="675" height="382" /><figcaption>One possible monojet process. The radiated gluon produces a jet, while the two χ particles escape detection. This diagram illustrates the hypothesis.</figcaption></figure>
+
+## Which events make it into the sample?
+
+The trigger decides which collisions the experiment records. If we use the missing transverse energy trigger to select our sample, we can’t see the events it missed. To measure its efficiency, I start with events selected by a separate electron trigger.
+
+I group those events by missing transverse energy and measure the fraction in each interval that also passed the missing energy trigger. Comparing the curves for collision data and Monte Carlo simulation lets me check where the simulation reproduces the trigger response.
+
+## Analysis code
+
+The search is blinded. I’m sharing my [event selection, cutflow and plotting scripts](/repositories/) without internal data or search results.
+
+[← All research](/projects/)
+
+</div>
